@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://doxterponsel.my.id/sitemap.xml

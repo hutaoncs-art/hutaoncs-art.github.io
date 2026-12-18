@@ -20,12 +20,13 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Servis HP Sokaraja — Doxter Ponsel">
 <meta name="twitter:description" content="Cabang Sokaraja Doxter Ponsel. Servis HP, iPhone & laptop bergaransi. WA 0816-693-480.">
-<link rel="icon" href="/favicon.ico" type="image/x-icon">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cabang.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -35,6 +36,7 @@
   "image": "https://doxterponsel.my.id/og-image.jpg",
   "telephone": "+62816693480",
   "priceRange": "Rp",
+  "parentOrganization": { "@id": "https://doxterponsel.my.id/#org" },
   "hasMap": "https://maps.app.goo.gl/6zLopNS5dJfE7zZC7",
   "geo": {
     "@type": "GeoCoordinates",
@@ -69,6 +71,7 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Lewati ke konten</a>
 
 <header>
   <div class="wrap nav">
@@ -80,12 +83,12 @@
     </a>
         <nav class="nav-links" aria-label="Navigasi utama">
       <a href="index.html">Home</a>
-      <a href="layanan.html">Layanan</a>
-      <a href="kerusakan.html">Kerusakan Umum</a>
-      <a href="brand.html">Brand</a>
+      <a href="index.html#layanan">Layanan</a>
+      <a href="index.html#kerusakan">Kerusakan Umum</a>
+      <a href="index.html#brand">Brand</a>
       <a href="index.html#alur">Alur Servis</a>
-      <a href="testimoni.html">Testimoni</a>
-      <a href="kontak.html">Lokasi</a>
+      <a href="index.html#testimoni">Testimoni</a>
+      <a href="index.html#cabang">Lokasi</a>
     </nav>
     <div class="nav-cta">
       <a class="btn btn-ghost" href="tel:+62816693480">Telepon</a>
@@ -98,17 +101,17 @@
   <div class="mobile-overlay" id="mobileOverlay"></div>
     <div class="wrap mobile-panel" id="mobilePanel">
     <a href="index.html">Home</a>
-    <a href="layanan.html">Layanan</a>
-    <a href="kerusakan.html">Kerusakan Umum</a>
-    <a href="brand.html">Brand yang Didukung</a>
+    <a href="index.html#layanan">Layanan</a>
+    <a href="index.html#kerusakan">Kerusakan Umum</a>
+    <a href="index.html#brand">Brand yang Didukung</a>
     <a href="index.html#alur">Alur Servis</a>
-    <a href="testimoni.html">Testimoni</a>
-    <a href="kontak.html">Lokasi &amp; Kontak</a>
+    <a href="index.html#testimoni">Testimoni</a>
+    <a href="index.html#cabang">Lokasi &amp; Kontak</a>
     <a href="tel:+62816693480">Telepon: 0816-693-480</a>
   </div>
 </header>
 
-<main>
+<main id="main">
   <section class="hero">
     <div class="wrap">
       <p class="eyebrow">Cabang Sokaraja</p>
@@ -125,7 +128,7 @@
           <h2>Doxter Ponsel — Sokaraja</h2>
         </div>
       </div>
-      <div class="loc-grid reveal">
+      <div class="loc-grid">
         <div class="loc-card">
           <div class="loc-row">
             <svg aria-hidden="true"><path d="M12 22s7-6.6 7-12a7 7 0 10-14 0c0 5.4 7 12 7 12z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.5"/></svg>
@@ -152,14 +155,16 @@
         </div>
 
         <div class="map-card" style="min-height:0; overflow:hidden;">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.0070052625097!2d109.29656143949569!3d-7.464475173611421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655b003d8a0be3%3A0xc67ec828c4da98b!2sDOXTER%20PONSEL%20-%20SOKARAJA!5e0!3m2!1sen!2sid!4v1787967615860!5m2!1sen!2sid" width="100%" height="400" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.0070052625097!2d109.29656143949569!3d-7.464475173611421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655b003d8a0be3%3A0xc67ec828c4da98b!2sDOXTER%20PONSEL%20-%20SOKARAJA!5e0!3m2!1sen!2sid!4v1787967615860!5m2!1sen!2sid" width="100%" height="400" style="border:0; display:block;" allowfullscreen="" loading="eager" title="Peta Doxter Ponsel Sokaraja" referrerpolicy="strict-origin-when-cross-origin"></iframe>
           <a class="btn btn-ghost map-open" href="https://maps.app.goo.gl/6zLopNS5dJfE7zZC7" target="_blank" rel="noopener">Buka di Google Maps ↗</a>
         </div>
       </div>
 
-      <div class="branch-links reveal">
+      <div class="branch-links">
+        <a href="lokasi-ump.html">Cabang UMP</a>
         <a href="lokasi-purwokerto.html">Cabang Purwokerto</a>
-        <a href="lokasi-sokaraja.html">Cabang Sokaraja</a>
+        <a href="lokasi-sokaraja.html" aria-current="page">Cabang Sokaraja</a>
+        <a href="index.html?cari=1#cabang">&#128205; Cari konter terdekat</a>
       </div>
     </div>
   </section>
@@ -189,6 +194,7 @@
           <h3>Purwokerto</h3>
           <p>Melayani seluruh area Purwokerto, termasuk cabang utama kami di Jl. Ahmad Yani.</p>
           <div class="branch-links" style="justify-content:flex-start; margin-top:16px;">
+            <a href="lokasi-ump.html">UMP (Cabang)</a>
             <a href="lokasi-purwokerto.html">Purwokerto (Cabang)</a>
             <a href="wilayah/purwokerto-barat.html">Purwokerto Barat</a>
             <a href="wilayah/purwokerto-timur.html">Purwokerto Timur</a>
@@ -243,12 +249,13 @@
     <div class="foot-grid">
       <div class="foot-col">
         <h3>Doxter Ponsel</h3>
-        <p style="color:var(--ink-soft); max-width:240px;">Klinik servis HP, laptop, dan Apple di Purwokerto &amp; Sokaraja, Banyumas. Diagnosa jujur, perbaikan bergaransi.</p>
+        <p style="color:var(--ink-soft); max-width:240px;">Klinik servis HP, laptop, dan Apple di Purwokerto, Sokaraja &amp; UMP, Banyumas. Diagnosa jujur, perbaikan bergaransi.</p>
         <a href="https://wa.me/62816693480" target="_blank" rel="noopener">WhatsApp: 0816-693-480</a>
         <a href="https://instagram.com/service_hp_doxter_ponsel_pwt" target="_blank" rel="noopener">@service_hp_doxter_ponsel_pwt</a>
       </div>
       <div class="foot-col">
         <h3>Area Purwokerto</h3>
+        <a href="lokasi-ump.html">Cabang UMP</a>
         <a href="lokasi-purwokerto.html">Cabang Purwokerto</a>
         <a href="wilayah/purwokerto-barat.html">Purwokerto Barat</a>
         <a href="wilayah/purwokerto-timur.html">Purwokerto Timur</a>
@@ -288,17 +295,17 @@
       <div class="foot-col">
         <h3>Halaman</h3>
         <a href="wilayah/index.html">Semua Wilayah</a>
-        <a href="layanan.html">Layanan</a>
-        <a href="kerusakan.html">Kerusakan Umum</a>
-        <a href="brand.html">Brand Didukung</a>
-        <a href="testimoni.html">Testimoni</a>
-        <a href="faq.html">FAQ</a>
-        <a href="kontak.html">Kontak</a>
+        <a href="index.html#layanan">Layanan</a>
+        <a href="index.html#kerusakan">Kerusakan Umum</a>
+        <a href="index.html#brand">Brand Didukung</a>
+        <a href="index.html#testimoni">Testimoni</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#cabang">Kontak</a>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> Doxter Ponsel. Semua hak dilindungi.</span>
-      <span>Doxter Ponsel &middot; Purwokerto &amp; Sokaraja</span>
+      <span>Doxter Ponsel &middot; Purwokerto, Sokaraja &amp; UMP</span>
     </div>
   </div>
 </footer>
