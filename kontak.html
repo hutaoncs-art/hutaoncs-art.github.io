@@ -3,15 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Lokasi & Kontak Servis HP — Doxter Ponsel Purwokerto &amp; Sokaraja</title>
-<meta name="description" content="Dua cabang servis HP Doxter Ponsel: Purwokerto (Jl. Ahmad Yani No.21B, Kedungwuluh) & Sokaraja (Dusun 1, Sokaraja Kidul). WA 0816-693-480. Konsultasi & cek harga gratis.">
+<title>Lokasi & Kontak Servis HP — Doxter Ponsel Purwokerto, Sokaraja &amp; UMP</title>
+<meta name="description" content="Tiga cabang servis HP Doxter Ponsel: Purwokerto (Jl. Ahmad Yani No.21B, Kedungwuluh), Sokaraja (Dusun 1, Sokaraja Kidul) & dekat kampus UMP. WA 0816-693-480. Konsultasi & cek harga gratis.">
 <meta name="keywords" content="service handphone, service handphone terdekat, servis hp, servis iphone, service hp android terdekat, servis center laptop hp, servis hp iphone terdekat, alamat doxter ponsel, lokasi servis hp purwokerto, servis hp sokaraja, konter hp sokaraja, kontak doxter ponsel, wa servis hp, rute servis hp purwokerto">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://doxterponsel.my.id/kontak.html">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Lokasi & Kontak Servis HP — Doxter Ponsel Purwokerto &amp; Sokaraja">
-<meta property="og:description" content="Dua cabang Doxter Ponsel: Purwokerto & Sokaraja. WA 0816-693-480. Diagnosa gratis.">
+<meta property="og:title" content="Lokasi & Kontak Servis HP — Doxter Ponsel Purwokerto, Sokaraja &amp; UMP">
+<meta property="og:description" content="Tiga cabang Doxter Ponsel: Purwokerto, Sokaraja & UMP. WA 0816-693-480. Diagnosa gratis.">
 <meta property="og:image" content="https://doxterponsel.my.id/og-image.jpg">
 <meta property="og:site_name" content="Doxter Ponsel">
 <meta property="og:url" content="https://doxterponsel.my.id/kontak.html">
@@ -19,25 +19,26 @@
 <meta name="twitter:image" content="https://doxterponsel.my.id/og-image.jpg">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Lokasi & Kontak Servis HP — Doxter Ponsel">
-<meta name="twitter:description" content="Dua cabang Doxter Ponsel: Purwokerto & Sokaraja. WA 0816-693-480.">
+<meta name="twitter:description" content="Tiga cabang Doxter Ponsel: Purwokerto, Sokaraja & UMP. WA 0816-693-480.">
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="cabang.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": ["ElectronicsStore", "MobilePhoneRepairStore", "LocalBusiness"],
-  "name": "Doxter Ponsel - Servis HP Purwokerto & Sokaraja",
+  "name": "Doxter Ponsel - Servis HP Purwokerto, Sokaraja & UMP",
   "url": "https://doxterponsel.my.id/kontak.html",
   "telephone": "+62816693480",
   "priceRange": "Rp",
   "openingHoursSpecification": [
     {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"21:00"}
   ],
-  "areaServed": ["Purwokerto","Sokaraja","Banyumas"],
+  "areaServed": ["Purwokerto","Sokaraja","Banyumas","Kembaran","Dukuhwaluh"],
   "department": [
     {
       "@type": "MobilePhoneRepairStore",
@@ -58,6 +59,14 @@
       "openingHoursSpecification": [
         {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"21:00"}
       ]
+    },
+    {
+      "@type": "MobilePhoneRepairStore",
+      "name": "Doxter Ponsel - UMP",
+      "telephone": "+62816693480",
+      "url": "https://doxterponsel.my.id/lokasi-ump.html",
+      "geo": {"@type":"GeoCoordinates","latitude":-7.4141655,"longitude":109.2698541},
+      "address": {"@type":"PostalAddress","streetAddress":"Dekat Universitas Muhammadiyah Purwokerto (UMP)","addressLocality":"Purwokerto","addressRegion":"Jawa Tengah","addressCountry":"ID"}
     }
   ]
 }
@@ -112,92 +121,93 @@
     </div>
   </section>
 
-  <section>
+  <!-- ============ CABANG & LOKASI ============ -->
+  <!-- OPSI PRIORITAS: ubah data-prioritas di bawah -> ump | purwokerto | sokaraja | semua
+       data-margin-km = cabang prioritas tetap tampil paling atas selama selisih jaraknya
+       dari cabang terdekat tidak lebih dari angka ini (km). Dipakai saat tombol "Konter Terdekat" ditekan. -->
+  <section id="cabang" data-prioritas="ump" data-margin-km="3" style="background:var(--bg-soft);">
+    <span id="lokasi" aria-hidden="true"></span>
     <div class="wrap">
-      <div class="section-head reveal">
+      <div class="section-head">
         <div>
-          <p class="eyebrow">Dua Cabang</p>
-          <h2>Purwokerto &amp; Sokaraja</h2>
+          <p class="eyebrow">Kunjungi Klinik Kami</p>
+          <h2>3 cabang, satu nomor WhatsApp</h2>
         </div>
+        <p class="section-note">Pilih cabang untuk melihat petanya, atau cari yang paling dekat dari lokasimu.</p>
       </div>
-      <div class="loc-grid reveal">
-        <div class="loc-card">
-          <h3 style="margin-bottom:6px;">Cabang Purwokerto</h3>
-          <div class="loc-row">
-            <svg aria-hidden="true"><path d="M12 22s7-6.6 7-12a7 7 0 10-14 0c0 5.4 7 12 7 12z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.5"/></svg>
-            <div>
-              <div class="l">Alamat</div>
-              <div class="v">Jl. Ahmad Yani No.21B, Kedungwuluh, Purwokerto Barat, Banyumas, Jawa Tengah</div>
-            </div>
-          </div>
-          <div class="loc-row">
-            <svg aria-hidden="true"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2c1 3 3 5 6 6l2-2 5 2v2c0 1-1 2-2 2C10 20 4 14 4 5z" stroke="currentColor" stroke-width="1.4"/></svg>
-            <div>
-              <div class="l">WhatsApp / Telepon</div>
-              <div class="v"><a href="https://wa.me/62816693480" target="_blank" rel="noopener">0816-693-480</a></div>
-            </div>
-          </div>
-          <div class="loc-row">
-            <svg aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.4"/><path d="M3 7l9 6 9-6" stroke="currentColor" stroke-width="1.4"/></svg>
-            <div>
-              <div class="l">Instagram</div>
-              <div class="v"><a href="https://instagram.com/service_hp_doxter_ponsel_pwt" target="_blank" rel="noopener">@service_hp_doxter_ponsel_pwt</a></div>
-            </div>
-          </div>
-          <div class="loc-row">
-            <svg aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
-            <div>
-              <div class="l">Jam Operasional</div>
-              <div class="v">Setiap hari: 09.00–21.00</div>
-            </div>
-          </div>
-          <a class="btn btn-primary" style="margin-top:20px; width:100%; justify-content:center;" href="https://wa.me/62816693480?text=Halo%20Doxter%20Ponsel%2C%20saya%20ingin%20booking%20servis%20di%20cabang%20Purwokerto" target="_blank" rel="noopener">Cek Harga Gratis</a>
+
+      <div class="finder">
+        <button type="button" class="btn btn-primary finder-btn" id="btnNearest">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="7.5" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Cari Konter Terdekat</span>
+        </button>
+        <p class="finder-hint" id="finderStatus" role="status" aria-live="polite">Lokasi hanya dipakai di browsermu untuk menghitung jarak dan tidak disimpan.</p>
+        <ol class="nearest-list" id="nearestResult" hidden></ol>
+      </div>
+
+      <div class="branch-layout">
+        <div class="map-card branch-map">
+          <iframe id="branchMap" data-branch="ump" title="Peta cabang Doxter Ponsel"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.4!2d109.2698541!3d-7.4141655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655fffff8f9235%3A0x4f3fbf1169fc8a9b!2sDOXTER%20PONSEL%20near%20UMP!5e0!3m2!1sid!2sid!4v1797590268847!5m2!1sid!2sid"
+                  width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <a id="branchMapOpen" class="btn btn-ghost branch-map-open" href="https://maps.app.goo.gl/a7ttbyTjH5sDMhZZ7" target="_blank" rel="noopener">Buka di Google Maps &#8599;</a>
         </div>
 
-        <div class="loc-card">
-          <h3 style="margin-bottom:6px;">Cabang Sokaraja</h3>
-          <div class="loc-row">
-            <svg aria-hidden="true"><path d="M12 22s7-6.6 7-12a7 7 0 10-14 0c0 5.4 7 12 7 12z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.5"/></svg>
-            <div>
-              <div class="l">Alamat</div>
-              <div class="v">Dusun 1, Sokaraja Kidul, Kec. Sokaraja, Kabupaten Banyumas, Jawa Tengah 53181</div>
+        <div class="branch-list">
+          <article class="branch-card" data-branch="ump" data-name="Cabang UMP" data-lat="-7.4141655" data-lng="109.2698541"
+                   data-embed="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.4!2d109.2698541!3d-7.4141655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655fffff8f9235%3A0x4f3fbf1169fc8a9b!2sDOXTER%20PONSEL%20near%20UMP!5e0!3m2!1sid!2sid!4v1797590268847!5m2!1sid!2sid" data-gmaps="https://maps.app.goo.gl/a7ttbyTjH5sDMhZZ7">
+            <h3>Cabang UMP</h3>
+            <p class="branch-addr">Dekat kampus Universitas Muhammadiyah Purwokerto (UMP)</p>
+            <p class="branch-meta">Jam buka: tanya via WhatsApp</p>
+            <div class="branch-actions">
+              <button type="button" class="btn btn-ghost" data-action="show-map" aria-pressed="false">Lihat di peta</button>
+              <a class="btn btn-ghost" data-role="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=-7.4141655,109.2698541&amp;travelmode=driving" target="_blank" rel="noopener">Rute</a>
+              <a class="btn btn-primary" href="https://wa.me/62816693480?text=Halo%20Doxter%20Ponsel%2C%20saya%20ingin%20servis%20di%20cabang%20UMP" target="_blank" rel="noopener">WhatsApp</a>
             </div>
-          </div>
-          <div class="loc-row">
-            <svg aria-hidden="true"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2c1 3 3 5 6 6l2-2 5 2v2c0 1-1 2-2 2C10 20 4 14 4 5z" stroke="currentColor" stroke-width="1.4"/></svg>
-            <div>
-              <div class="l">WhatsApp / Telepon</div>
-              <div class="v"><a href="https://wa.me/62816693480" target="_blank" rel="noopener">0816-693-480</a></div>
+            <a class="branch-more" href="lokasi-ump.html">Detail cabang &rarr;</a>
+          </article>
+          <article class="branch-card" data-branch="purwokerto" data-name="Cabang Purwokerto" data-lat="-7.4180868" data-lng="109.2277270"
+                   data-embed="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.4253578084586!2d109.22772701060516!3d-7.4180868730322205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655e5e895d1f51%3A0xa463ad7febb2d32!2sPT%20doxter%20ponsel%20purwokerto!5e0!3m2!1sen!2sid!4v1787413716656!5m2!1sen!2sid" data-gmaps="https://www.google.com/maps/search/?api=1&amp;query=Doxter+Ponsel+Jl+Ahmad+Yani+No+21B+Kedungwuluh+Purwokerto+Barat">
+            <h3>Cabang Purwokerto</h3>
+            <p class="branch-addr">Jl. Ahmad Yani No.21B, Kedungwuluh, Purwokerto Barat</p>
+            <p class="branch-meta">Setiap hari: 09.00–21.00</p>
+            <div class="branch-actions">
+              <button type="button" class="btn btn-ghost" data-action="show-map" aria-pressed="false">Lihat di peta</button>
+              <a class="btn btn-ghost" data-role="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=-7.4180868,109.2277270&amp;travelmode=driving" target="_blank" rel="noopener">Rute</a>
+              <a class="btn btn-primary" href="https://wa.me/62816693480?text=Halo%20Doxter%20Ponsel%2C%20saya%20ingin%20servis%20di%20cabang%20Purwokerto" target="_blank" rel="noopener">WhatsApp</a>
             </div>
-          </div>
-          <div class="loc-row">
-            <svg aria-hidden="true"><path d="M12 22s7-6.6 7-12a7 7 0 10-14 0c0 5.4 7 12 7 12z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.5"/></svg>
-            <div>
-              <div class="l">Jam Operasional</div>
-              <div class="v">Setiap hari: 09.00–21.00</div>
+            <a class="branch-more" href="lokasi-purwokerto.html">Detail cabang &rarr;</a>
+          </article>
+          <article class="branch-card" data-branch="sokaraja" data-name="Cabang Sokaraja" data-lat="-7.4644751" data-lng="109.2965614"
+                   data-embed="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.0070052625097!2d109.29656143949569!3d-7.464475173611421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655b003d8a0be3%3A0xc67ec828c4da98b!2sDOXTER%20PONSEL%20-%20SOKARAJA!5e0!3m2!1sen!2sid!4v1787967615860!5m2!1sen!2sid" data-gmaps="https://maps.app.goo.gl/6zLopNS5dJfE7zZC7">
+            <h3>Cabang Sokaraja</h3>
+            <p class="branch-addr">Dusun 1, Sokaraja Kidul, Kec. Sokaraja, Banyumas</p>
+            <p class="branch-meta">Setiap hari: 09.00–21.00</p>
+            <div class="branch-actions">
+              <button type="button" class="btn btn-ghost" data-action="show-map" aria-pressed="false">Lihat di peta</button>
+              <a class="btn btn-ghost" data-role="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=-7.4644751,109.2965614&amp;travelmode=driving" target="_blank" rel="noopener">Rute</a>
+              <a class="btn btn-primary" href="https://wa.me/62816693480?text=Halo%20Doxter%20Ponsel%2C%20saya%20ingin%20servis%20di%20cabang%20Sokaraja" target="_blank" rel="noopener">WhatsApp</a>
             </div>
-          </div>
-          <a class="btn btn-primary" style="margin-top:20px; width:100%; justify-content:center;" href="https://wa.me/62816693480?text=Halo%20Doxter%20Ponsel%2C%20saya%20ingin%20booking%20servis%20di%20cabang%20Sokaraja" target="_blank" rel="noopener">Cek Harga Gratis</a>
-        </div>
-
-        <div class="map-card" style="min-height:0; overflow:hidden;">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.4253578084586!2d109.22772701060516!3d-7.4180868730322205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655e5e895d1f51%3A0xa463ad7febb2d32!2sPT%20doxter%20ponsel%20purwokerto!5e0!3m2!1sen!2sid!4v1787413716656!5m2!1sen!2sid" width="100%" height="380" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-          <a class="btn btn-ghost map-open" href="https://www.google.com/maps/search/?api=1&query=Doxter+Ponsel+Jl+Ahmad+Yani+No+21B+Kedungwuluh+Purwokerto+Barat" target="_blank" rel="noopener">Peta Purwokerto ↗</a>
-        </div>
-
-        <div class="map-card" style="min-height:0; overflow:hidden;">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3956.0070052625097!2d109.29656143949569!3d-7.464475173611421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e655b003d8a0be3%3A0xc67ec828c4da98b!2sDOXTER%20PONSEL%20-%20SOKARAJA!5e0!3m2!1sen!2sid!4v1787967615860!5m2!1sen!2sid" width="100%" height="380" style="border:0; display:block;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-          <a class="btn btn-ghost map-open" href="https://maps.app.goo.gl/6zLopNS5dJfE7zZC7" target="_blank" rel="noopener">Peta Sokaraja ↗</a>
+            <a class="branch-more" href="lokasi-sokaraja.html">Detail cabang &rarr;</a>
+          </article>
         </div>
       </div>
 
-      <div class="branch-links reveal">
-        <a href="lokasi-purwokerto.html">Halaman Cabang Purwokerto</a>
-        <a href="lokasi-sokaraja.html">Halaman Cabang Sokaraja</a>
+      <div class="contact-strip">
+        <a href="https://wa.me/62816693480" target="_blank" rel="noopener">WhatsApp: 0816-693-480</a>
+        <a href="tel:+62816693480">Telepon</a>
+        <a href="https://instagram.com/service_hp_doxter_ponsel_pwt" target="_blank" rel="noopener">@service_hp_doxter_ponsel_pwt</a>
+      </div>
+
+      <div class="branch-links">
+        <a href="lokasi-ump.html">Cabang UMP</a>
+        <a href="lokasi-purwokerto.html">Cabang Purwokerto</a>
+        <a href="lokasi-sokaraja.html">Cabang Sokaraja</a>
         <a href="wilayah/index.html">Semua Wilayah</a>
       </div>
     </div>
   </section>
+
 
   <section style="background:var(--bg-soft);">
     <div class="wrap">
@@ -261,6 +271,7 @@
               <option value="" disabled selected>Pilih cabang</option>
               <option>Purwokerto (Jl. Ahmad Yani)</option>
               <option>Sokaraja (Sokaraja Kidul)</option>
+              <option>UMP (dekat kampus UMP)</option>
             </select>
           </div>
           <div class="bf">
@@ -303,7 +314,7 @@
     <div class="foot-grid">
       <div class="foot-col">
         <h3>Doxter Ponsel</h3>
-        <p style="color:var(--ink-soft); max-width:240px;">Klinik servis HP, laptop, dan Apple di Purwokerto &amp; Sokaraja, Banyumas. Diagnosa jujur, perbaikan bergaransi.</p>
+        <p style="color:var(--ink-soft); max-width:240px;">Klinik servis HP, laptop, dan Apple di Purwokerto, Sokaraja &amp; UMP, Banyumas. Diagnosa jujur, perbaikan bergaransi.</p>
         <a href="https://wa.me/62816693480" target="_blank" rel="noopener">WhatsApp: 0816-693-480</a>
         <a href="https://instagram.com/service_hp_doxter_ponsel_pwt" target="_blank" rel="noopener">@service_hp_doxter_ponsel_pwt</a>
       </div>
@@ -358,7 +369,7 @@
     </div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> Doxter Ponsel. Semua hak dilindungi.</span>
-      <span>Doxter Ponsel &middot; Purwokerto &amp; Sokaraja</span>
+      <span>Doxter Ponsel &middot; Purwokerto, Sokaraja &amp; UMP</span>
     </div>
   </div>
 </footer>
@@ -371,5 +382,7 @@
 </a>
 
 <script src="main.js"></script>
+<script src="track.js" defer></script>
+<script src="cabang.js" defer></script>
 </body>
 </html>
