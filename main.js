@@ -81,7 +81,7 @@ if (cekForm) {
     var msg = "Halo Doxter Ponsel, saya mau cek gratis. Berikut info HP saya:\n\n"
       + "Nama: " + nama + "\nNo. HP: " + wa + "\nMerek: " + merek
       + "\nTipe: " + tipe + "\nKeluhan: " + keluhan;
-    window.open("https://wa.me/62816693480?text=" + encodeURIComponent(msg + refTag()), "_blank");
+    window.open("https://wa.me/62816694953?text=" + encodeURIComponent(msg + refTag()), "_blank");
   });
 }
 
@@ -102,6 +102,6 @@ if (bookingForm) {
       + "\nKerusakan: " + kerusakan
       + "\nCabang: " + branch
       + (keterangan ? "\nKeterangan: " + keterangan : "");
-    window.open("https://wa.me/62816693480?text=" + encodeURIComponent(msg + refTag()), "_blank");
+    window.open("https://wa.me/62816694953?text=" + encodeURIComponent(msg + refTag()), "_blank");
   });
 }
