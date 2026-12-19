@@ -60,6 +60,14 @@ if (countEl) {
   countIO.observe(countEl);
 }
 
+// Kode asal iklan (diisi track.js dari ?gclid / ?fbclid / ?utm_*), ditambahkan ke pesan WhatsApp
+function refTag() {
+  try {
+    var r = sessionStorage.getItem('dx_ref');
+    return r ? ' [ref: ' + r + ']' : '';
+  } catch (e) { return ''; }
+}
+
 // Form submit
 const cekForm = document.getElementById('cekgratisForm');
 if (cekForm) {
@@ -73,7 +81,7 @@ if (cekForm) {
     var msg = "Halo Doxter Ponsel, saya mau cek gratis. Berikut info HP saya:\n\n"
       + "Nama: " + nama + "\nNo. HP: " + wa + "\nMerek: " + merek
       + "\nTipe: " + tipe + "\nKeluhan: " + keluhan;
-    window.open("https://wa.me/62816693480?text=" + encodeURIComponent(msg), "_blank");
+    window.open("https://wa.me/62816693480?text=" + encodeURIComponent(msg + refTag()), "_blank");
   });
 }
 
@@ -94,6 +102,6 @@ if (bookingForm) {
       + "\nKerusakan: " + kerusakan
       + "\nCabang: " + branch
       + (keterangan ? "\nKeterangan: " + keterangan : "");
-    window.open("https://wa.me/62816693480?text=" + encodeURIComponent(msg), "_blank");
+    window.open("https://wa.me/62816693480?text=" + encodeURIComponent(msg + refTag()), "_blank");
   });
 }

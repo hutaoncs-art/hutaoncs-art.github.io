@@ -20,8 +20,8 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Servis HP Purwokerto — Doxter Ponsel">
 <meta name="twitter:description" content="Cabang Purwokerto Doxter Ponsel. Servis HP, iPhone & laptop bergaransi. WA 0816-693-480.">
-<link rel="icon" href="favicon.ico" type="image/x-icon">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -82,12 +82,12 @@
     </a>
         <nav class="nav-links" aria-label="Navigasi utama">
       <a href="index.html">Home</a>
-      <a href="index.html#layanan">Layanan</a>
-      <a href="index.html#kerusakan">Kerusakan Umum</a>
-      <a href="index.html#brand">Brand</a>
+      <a href="layanan.html">Layanan</a>
+      <a href="kerusakan.html">Kerusakan Umum</a>
+      <a href="brand.html">Brand</a>
       <a href="index.html#alur">Alur Servis</a>
-      <a href="index.html#testimoni">Testimoni</a>
-      <a href="index.html#cabang">Lokasi</a>
+      <a href="testimoni.html">Testimoni</a>
+      <a href="kontak.html">Lokasi</a>
     </nav>
     <div class="nav-cta">
       <a class="btn btn-ghost" href="tel:+62816693480">Telepon</a>
@@ -100,22 +100,27 @@
   <div class="mobile-overlay" id="mobileOverlay"></div>
     <div class="wrap mobile-panel" id="mobilePanel">
     <a href="index.html">Home</a>
-    <a href="index.html#layanan">Layanan</a>
-    <a href="index.html#kerusakan">Kerusakan Umum</a>
-    <a href="index.html#brand">Brand yang Didukung</a>
+    <a href="layanan.html">Layanan</a>
+    <a href="kerusakan.html">Kerusakan Umum</a>
+    <a href="brand.html">Brand yang Didukung</a>
     <a href="index.html#alur">Alur Servis</a>
-    <a href="index.html#testimoni">Testimoni</a>
-    <a href="index.html#cabang">Lokasi &amp; Kontak</a>
+    <a href="testimoni.html">Testimoni</a>
+    <a href="kontak.html">Lokasi &amp; Kontak</a>
     <a href="tel:+62816693480">Telepon: 0816-693-480</a>
   </div>
 </header>
 
-<main id="main">
+<main id="main" data-branch="purwokerto">
   <section class="hero">
     <div class="wrap">
       <p class="eyebrow">Cabang Purwokerto</p>
       <h1>Servis HP terdekat<br>di <span class="hl">Purwokerto</span></h1>
       <p class="hero-lede">Diagnosa gratis, garansi setiap perbaikan. Nomor WA sama untuk semua cabang — hanya lokasinya yang berbeda.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/62816693480?text=Halo%20Doxter%20Ponsel%2C%20saya%20ingin%20servis%20di%20cabang%20Purwokerto" target="_blank" rel="noopener">Chat WhatsApp</a>
+        <a class="btn btn-ghost" data-role="route" href="https://www.google.com/maps/dir/?api=1&amp;destination=-7.4180868,109.2277270&amp;travelmode=driving" target="_blank" rel="noopener">Rute ke Toko</a>
+        <a class="btn btn-ghost" href="tel:+62816693480">Telepon</a>
+      </div>
     </div>
   </section>
 
@@ -170,7 +175,7 @@
         <a href="lokasi-ump.html">Cabang UMP</a>
         <a href="lokasi-purwokerto.html" aria-current="page">Cabang Purwokerto</a>
         <a href="lokasi-sokaraja.html">Cabang Sokaraja</a>
-        <a href="index.html?cari=1#cabang">&#128205; Cari konter terdekat</a>
+        <a href="kontak.html?cari=1#cabang">&#128205; Cari konter terdekat</a>
       </div>
     </div>
   </section>
@@ -307,12 +312,12 @@
       <div class="foot-col">
         <h3>Halaman</h3>
         <a href="wilayah/index.html">Semua Wilayah</a>
-        <a href="index.html#layanan">Layanan</a>
-        <a href="index.html#kerusakan">Kerusakan Umum</a>
-        <a href="index.html#brand">Brand Didukung</a>
-        <a href="index.html#testimoni">Testimoni</a>
-        <a href="index.html#faq">FAQ</a>
-        <a href="index.html#cabang">Kontak</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="kerusakan.html">Kerusakan Umum</a>
+        <a href="brand.html">Brand Didukung</a>
+        <a href="testimoni.html">Testimoni</a>
+        <a href="faq.html">FAQ</a>
+        <a href="kontak.html">Kontak</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -330,5 +335,6 @@
 </a>
 
 <script src="main.js"></script>
+<script src="track.js" defer></script>
 </body>
 </html>

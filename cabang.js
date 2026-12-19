@@ -133,6 +133,7 @@
     list.forEach(function (x, i) {
       var name = x.card.getAttribute('data-name');
       var li = el('li', 'nearest-item' + (i === 0 ? ' is-first' : ''));
+      li.setAttribute('data-branch', x.id);
 
       var info = el('div', 'nearest-info');
       var head = el('div', 'nearest-head');
@@ -192,6 +193,7 @@
       if (r) r.href = routeUrl(c, lat, lng);
     });
     selectBranch(list[0].id);
+    try { window.dispatchEvent(new CustomEvent('dx:nearest', { detail: { id: list[0].id } })); } catch (e) {}
     setBusy(false);
     setStatus('Urutan cabang di bawah sudah disesuaikan dengan lokasimu. Jarak dihitung garis lurus, bukan jarak jalan.');
     applyOrder(list.map(function (x) { return x.id; }));
